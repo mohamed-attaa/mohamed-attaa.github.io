@@ -71,7 +71,9 @@
     line-height:.94;letter-spacing:-.035em;font-weight:600;
     margin:0 0 26px;
   }
-  body.ar h1{letter-spacing:0;line-height:1.12;font-size:clamp(40px,8vw,88px)}
+  body.ar h1{letter-spacing:0;line-height:1.05}
+  .name-ar{display:none;margin:0 0 10px;font-size:clamp(18px,2.2vw,24px);line-height:1.4;color:var(--muted)}
+  body.ar .name-ar{display:block}
   .lede{font-size:clamp(17px,2.1vw,21px);line-height:1.55;max-width:36em;color:#2a2a26;margin:0 0 34px;font-weight:300}
   body.ar .lede{line-height:1.9}
   .cta{display:flex;flex-wrap:wrap;gap:10px}
@@ -142,7 +144,7 @@
   /* contact */
   .contact{border-top:1px solid var(--line)}
   .contact h2{font-size:clamp(30px,5.4vw,54px);line-height:1.1;letter-spacing:-.03em;font-weight:600;margin:0 0 26px;max-width:20em}
-  body.ar .contact h2{letter-spacing:0;line-height:1.35}
+  body.ar .contact h2{letter-spacing:0;line-height:1.5;font-size:clamp(21px,2.6vw,27px);max-width:26em}
   .mail{font-size:clamp(19px,3.2vw,28px);font-weight:500;border-bottom:1px solid var(--ink);padding-bottom:2px;display:inline-block}
   .mail:hover{color:var(--accent);border-color:var(--accent)}
   .profiles{list-style:none;display:flex;flex-wrap:wrap;gap:10px 12px;margin:34px 0 0;padding:0}
@@ -186,10 +188,11 @@
   <section class="hero">
     <div class="wrap">
       <p class="eyebrow" data-en="Full-stack web developer · Egypt" data-ar="مطور ويب فل ستاك · مصر">Full-stack web developer · Egypt</p>
-      <h1 data-en="Mohamed Atta" data-ar="محمد عطا">Mohamed Atta</h1>
+      <h1>Mohamed Atta</h1>
+      <p class="name-ar" lang="ar">محمد عطا</p>
       <p class="lede"
          data-en="I build websites, platforms and web apps for companies in Egypt, the Gulf and Europe. React on the front end, Node.js and Java/Spring Boot on the back end."
-         data-ar="أبني مواقع ومنصات وتطبيقات ويب لشركات في مصر والخليج وأوروبا. React في الواجهة، وNode.js وJava/Spring Boot في الخلفية.">I build websites, platforms and web apps for companies in Egypt, the Gulf and Europe. React on the front end, Node.js and Java/Spring Boot on the back end.</p>
+         data-ar="أبني مواقع ومنصات وتطبيقات ويب لشركات في مصر والخليج وأوروبا. React في الواجهة، و Node.js و Java/Spring Boot في الخلفية.">I build websites, platforms and web apps for companies in Egypt, the Gulf and Europe. React on the front end, Node.js and Java/Spring Boot on the back end.</p>
 
       <div class="cta">
         <a class="btn solid" href="mailto:atta74276@gmail.com" data-en="Email me" data-ar="راسلني">Email me</a>
